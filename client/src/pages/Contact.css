@@ -1,0 +1,94 @@
+/* src/components/Contact.css */
+.contact-container {
+    padding: 30px;
+    background-color: #fafafa;
+}
+
+.contact-title {
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.contact-layout {
+    display: flex;
+    gap: 40px;
+}
+
+/* Các thẻ card trắng (Thông tin & Form) */
+.contact-card {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.info-section {
+    flex: 1;
+}
+
+.form-section {
+    flex: 1.5;
+}
+
+.contact-card h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Phần bản đồ */
+.map-wrapper {
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.map-img {
+    width: 100%;
+    display: block;
+}
+
+/* Form nhập liệu */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-input, .contact-textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Hiệu ứng khi nhấn vào ô nhập */
+.contact-input:focus, .contact-textarea:focus {
+    border-color: #e67e22;
+    box-shadow: 0 0 5px rgba(230, 126, 34, 0.2);
+}
+
+.btn-send-contact {
+    padding: 12px;
+    background-color: #e67e22;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-send-contact:hover {
+    background-color: #d35400;
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 768px) {
+    .contact-layout {
+        flex-direction: column;
+    }
+}

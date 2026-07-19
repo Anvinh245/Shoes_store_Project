@@ -1,0 +1,59 @@
+/* src/components/ShoesList.css */
+
+.shoes-list-container {
+    width: 100%;
+}
+
+/* Thanh thông báo phía trên */
+.results-status-bar {
+    padding: 0 20px;
+    margin-bottom: 15px;
+}
+
+.results-status-text {
+    color: #888;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.highlight-keyword {
+    color: #ff5722;
+}
+
+/* Lưới hiển thị sản phẩm (Grid) */
+.product-grid {
+    display: grid;
+    /* Tự động tính toán số cột dựa trên độ rộng màn hình */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 25px;
+    padding: 20px;
+    width: 100%;
+}
+
+/* Trạng thái Loading */
+.loading-status {
+    text-align: center;
+    padding: 50px;
+    color: #888;
+}
+
+/* Màn hình khi không tìm thấy sản phẩm */
+.empty-state {
+    text-align: center;
+    grid-column: 1 / -1; /* Trải dài hết các cột */
+    padding: 100px;
+    background-color: #f9f9f9;
+    border-radius: 15px;
+}
+
+.empty-state-icon {
+    font-size: 1.2rem;
+    color: #999;
+    margin: 0;
+}
+
+.empty-state-sub {
+    color: #bbb;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}

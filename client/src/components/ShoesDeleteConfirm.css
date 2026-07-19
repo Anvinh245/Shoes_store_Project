@@ -1,0 +1,63 @@
+/* src/components/ShoesDeleteConfirm.css */
+
+.delete-confirm-container {
+    padding: 20px;
+    animation: fadeIn 0.5s ease; /* Hiệu ứng hiện hình nhẹ nhàng */
+}
+
+.delete-title {
+    color: #dc3545; /* Màu đỏ cảnh báo */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.delete-card {
+    display: flex;
+    gap: 20px;
+    border: 2px solid #f8d7da; /* Viền đỏ nhạt */
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff5f5; /* Nền hồng nhạt cho dễ chú ý */
+}
+
+.delete-img {
+    width: 200px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.delete-info h3 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.delete-price {
+    font-weight: bold;
+    font-size: 18px;
+    color: #333;
+    margin: 15px 0;
+}
+
+.btn-confirm-delete {
+    padding: 12px 25px;
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.btn-confirm-delete:hover {
+    background-color: #a71d2a; /* Đỏ đậm hơn khi hover */
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

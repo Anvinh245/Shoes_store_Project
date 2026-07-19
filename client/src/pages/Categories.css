@@ -1,0 +1,52 @@
+/* src/components/Categories.css */
+
+.categories-container {
+    padding: 30px;
+}
+
+.categories-title {
+    margin-bottom: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.categories-grid {
+    display: grid;
+    /* Tự động co giãn số cột tùy theo màn hình */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.category-card {
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #fff;
+    border: 1px solid #eee;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: all 0.3s ease; /* Hiệu ứng mượt mà */
+}
+
+/* Hiệu ứng khi rê chuột vào: Nhích lên và đổ bóng đậm hơn */
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.category-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.category-name {
+    margin: 5px 0;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.category-count {
+    color: #888;
+    font-size: 14px;
+    margin: 0;
+}

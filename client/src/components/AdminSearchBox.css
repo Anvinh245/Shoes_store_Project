@@ -1,0 +1,35 @@
+/* Container bọc ngoài */
+.search-box-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Ô nhập liệu */
+.search-input {
+    padding: 8px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px; /* Thêm bo góc cho đẹp */
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #ff5722; /* Khi bấm vào ô thì đổi màu viền */
+}
+
+/* Nút bấm */
+.search-button {
+    padding: 8px 15px;
+    background-color: #ff5722;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s; /* Hiệu ứng đổi màu mượt */
+}
+
+.search-button:hover {
+    background-color: #e64a19; /* Rê chuột vào thì tối lại tí */
+}

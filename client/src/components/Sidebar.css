@@ -1,0 +1,167 @@
+/* Sidebar chung */
+.sidebar-aside {
+    width: 240px;
+    background-color: #111;
+    min-height: 100vh;
+    color: #fff;
+    position: fixed;
+    left: 0;
+    top: 0;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.5);
+    padding-top: 80px;
+    z-index: 1000;
+}
+
+.sidebar-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Các link phía dưới đáy */
+.sidebar-footer {
+    position: absolute;
+    bottom: 100px;
+    left: 25px;
+    color: #444;
+    font-size: 0.8rem;
+}
+
+.sidebar-footer p {
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.sidebar-footer p:hover {
+    color: #ff5722;
+}
+
+/* --- Style cho MenuItem --- */
+.menu-item-li {
+    margin-bottom: 5px;
+    overflow: hidden;
+}
+
+.menu-item-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.menu-item-header.active {
+    background-color: #1a1a1a;
+    border-left: 4px solid #ff5722;
+}
+
+.menu-icon {
+    margin-right: 15px;
+    font-size: 1.1rem;
+    transition: transform 0.3s ease;
+    width: 25px;
+    text-align: center;
+    color: #bbb;
+}
+
+.menu-icon.highlight {
+    color: #ff5722;
+}
+
+.menu-link {
+    text-decoration: none;
+    color: #bbb;
+    font-weight: bold;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    flex: 1;
+}
+
+.menu-link.active {
+    color: #ff5722;
+}
+
+/* Menu con (Submenu) */
+.submenu-container {
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: #0a0a0a;
+}
+
+.submenu-list {
+    list-style-type: none;
+    padding: 5px 0 5px 60px;
+}
+
+.submenu-item {
+    padding: 8px 0;
+}
+
+.submenu-link {
+    color: #777;
+    text-decoration: none;
+    font-size: 0.85rem;
+    display: block;
+    transition: color 0.2s;
+}
+
+.submenu-link:hover, .submenu-link.active {
+    color: #ff5722;
+}
+/* Sidebar.css */
+
+.sidebar-filter-wrapper {
+    padding: 25px 20px;
+    border-top: 1px solid #222; /* Đường kẻ mờ phân cách */
+    margin-top: 10px;
+}
+
+.filter-label-text {
+    font-size: 11px;
+    font-weight: 900;
+    color: #555; /* Màu xám mờ cho giống brand lớn */
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.filter-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-custom-select {
+    width: 100%;
+    padding: 10px;
+    background-color: #1a1a1a; /* Màu tối hơn sidebar tí */
+    color: #bbb;
+    border: 1px solid #333;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.sidebar-custom-select:hover {
+    border-color: #ff5722;
+    color: #fff;
+}
+
+.reset-link {
+    background: none;
+    border: none;
+    color: #ff5722;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+    text-decoration: underline;
+    opacity: 0.8;
+}
+
+.reset-link:hover {
+    opacity: 1;
+}

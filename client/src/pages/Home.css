@@ -1,0 +1,80 @@
+/* src/pages/Home.css */
+
+.home-container {
+    background-color: #f9f9f9 !important;
+    min-height: 100vh;
+    padding-bottom: 50px;
+    margin-left: 240px; /* Chừa chỗ cho Sidebar */
+    box-sizing: border-box;
+}
+
+/* Section Wrapper: Căn giữa nội dung giống hình */
+.section-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px; /* Tăng padding hai bên cho thoáng */
+}
+
+/* Card To (Trending) */
+.card-trending {
+    grid-row: span 2;
+    background-color: #fff !important;
+    padding: 30px;
+    border-radius: 8px; /* Bo nhẹ như hình */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05) !important;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Ảnh của card to phải nằm giữa */
+.trending-img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain !important;
+    margin: 40px 0;
+    z-index: 1;
+}
+
+/* Card Nhỏ (4 cái bên phải) */
+.card-small {
+    background-color: #fff !important;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03) !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+
+.card-small:hover {
+    transform: translateY(-5px);
+}
+
+/* Ảnh giày nhỏ */
+.card-small img {
+    width: 100%;
+    height: 150px; /* Tăng chiều cao ảnh cho cân đối */
+    object-fit: contain !important;
+    margin: 10px 0;
+}
+
+/* Nút Quick Add giống hình */
+.btn-quick-add {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #eee;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-quick-add:hover {
+    background-color: #111;
+    color: #fff;
+}

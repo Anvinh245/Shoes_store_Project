@@ -1,0 +1,84 @@
+[
+    {
+      "label": "Home",
+      "path": "/",
+      "icon": "home",
+      "role": ["guest", "user", "admin"],
+      "order": 1
+    },
+    {
+      "label": "Products",
+      "path": "/products",
+      "icon": "shoe",
+      "role": ["guest", "user", "admin"],
+      "order": 2,
+      "children": [
+        {
+          "label": "All Products",
+          "path": "/products"
+        },
+        {
+          "label": "Football",
+          "path": "/products?category=Football"
+        },
+        {
+          "label": "Running",
+          "path": "/products?category=Running"
+        },
+        {
+          "label": "Basketball",
+          "path": "/products?category=Basketball"
+        },
+        {
+          "label": "Badminton",
+          "path": "/products?category=Badminton"
+        },
+        {
+          "label": "Tennis",
+          "path": "/products?category=Tennis"
+        }
+      ]
+    },
+    {
+      "label": "Cart",
+      "path": "/cart",
+      "icon": "shopping-cart",
+      "role": ["user", "admin"],
+      "order": 3
+    },
+    {
+      "label": "Contact",
+      "path": "/contact",
+      "icon": "mail",
+      "role": ["guest", "user", "admin"],
+      "order": 4
+    },
+    {
+      "label": "About",
+      "path": "/about",
+      "icon": "info",
+      "role": ["guest", "user", "admin"],
+      "order": 5
+    },
+    {
+        "label": "Admin",
+        "path": "/admin",
+        "icon": "shield",
+        "role": ["admin"],
+        "order": 6,
+        "children": [
+          {
+            "label": "Thêm sản phẩm",
+            "path": "/admin/add"
+          },
+          {
+            "label": "Sửa sản phẩm",
+            "path": "/admin/edit"
+          },
+          {
+            "label": "Xóa sản phẩm",
+            "path": "/admin/delete"
+          }
+        ]
+      }
+  ]

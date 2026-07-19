@@ -1,0 +1,53 @@
+/* src/components/Header.css */
+.main-header {
+    background-color: #111;
+    color: #fff;
+    padding: 10px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    position: relative;
+    z-index: 2000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5); /* Thêm đổ bóng cho sang */
+}
+
+/* Khu vực Logo */
+.header-logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.header-logo-img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.header-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.header-logo-section:hover .header-title {
+    color: #ff5722; /* Rê chuột vào chữ Sport Store sẽ đổi màu cam */
+}
+
+/* Khu vực Giỏ hàng */
+.header-cart-section {
+    width: 120px;
+    text-align: right;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.header-cart-section:hover {
+    color: #ff5722;
+    transform: scale(1.05); /* Rê vào giỏ hàng nó to lên tí */
+}

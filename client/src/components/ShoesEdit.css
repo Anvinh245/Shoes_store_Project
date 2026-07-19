@@ -1,0 +1,99 @@
+/* src/components/ShoesEdit.css */
+
+.edit-page-container {
+    padding: 20px;
+}
+
+.edit-header {
+    margin-bottom: 20px;
+}
+
+.edit-header span {
+    color: #ff5722;
+}
+
+.edit-main-content {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* Cột hiển thị hình ảnh */
+.edit-image-sidebar {
+    width: 300px;
+}
+
+.edit-product-img {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.edit-product-img:hover {
+    transform: scale(1.02);
+}
+
+/* Cột Form nhập liệu */
+.edit-form-container {
+    flex: 1;
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.edit-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Đảm bảo padding không làm tràn ô */
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.edit-input:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40, 167, 69, 0.2);
+}
+
+/* Nút cập nhật */
+.btn-update-submit {
+    padding: 12px 20px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 10px;
+    width: 100%; /* Cho nút dài ra nhìn cho cân đối */
+    transition: background-color 0.2s;
+}
+
+.btn-update-submit:hover {
+    background-color: #218838;
+}
+
+/* Các trạng thái loading/error */
+.status-message {
+    padding: 20px;
+    font-weight: bold;
+}
+
+.error-message {
+    color: #dc3545;
+}

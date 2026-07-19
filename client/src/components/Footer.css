@@ -1,0 +1,26 @@
+/* src/components/Footer.css */
+.main-footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: auto; /* Giữ footer ở đáy trang */
+    border-top: 3px solid #e67e22;
+}
+
+.footer-copyright {
+    margin: 0;
+    font-weight: bold;
+}
+
+.footer-info {
+    font-size: 14px;
+    margin-top: 5px;
+    opacity: 0.7;
+}
+
+/* Thêm tí hiệu ứng cho chuyên nghiệp nè An */
+.main-footer:hover {
+    background-color: #1a1a1a;
+    transition: 0.3s;
+}
